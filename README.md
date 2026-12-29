@@ -2,7 +2,7 @@
 
 # Hi 👋 I'm Polisetty Poojitha
 
-### 🎓 3rd Year B.Tech Student · AI & Machine Learning · QIS Engineering College
+### 🎓 4th Year B.Tech Student · AI & Machine Learning · QIS Engineering College
 
 *Passionate about building intelligent systems that bridge the gap between research and real-world impact.*
 
